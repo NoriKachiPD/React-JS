@@ -1,0 +1,135 @@
+.cart {
+  padding: 20px;
+  max-width: 800px;
+  margin: auto;
+
+  h1 {
+    margin-bottom: 20px;
+    color: #333;
+    text-align: center;
+    font-size: 28px;
+    font-weight: bold;
+  }
+
+  .cart-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+    background-color: #fff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+
+    th,
+    td {
+      text-align: center;
+      padding: 15px;
+      border: 1px solid #ddd;
+    }
+
+    th {
+      background-color: #f8f9fa;
+      color: #333;
+      font-weight: bold;
+      font-size: 16px;
+    }
+
+    td {
+      color: #555;
+      font-size: 14px;
+    }
+
+    tr:hover {
+      background-color: #f1f1f1;
+    }
+  }
+
+  .cart-summary {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+    padding: 15px;
+    border-top: 2px solid #ddd;
+    font-size: 18px;
+    font-weight: bold;
+    background-color: #f9f9f9;
+
+    #Sum {
+      font-size: 20px;
+      color: #28a745;
+    }
+
+    .btn-buy {
+      padding: 15px 25px;
+      font-size: 18px;
+      font-weight: bold;
+      background-color: #28a745;
+      color: white;
+      border-radius: 8px;
+      border: none;
+      cursor: pointer;
+      transition: background-color 0.3s ease, transform 0.2s ease;
+      transform: translateX(0); /* Vị trí bắt đầu */
+      background: linear-gradient(-90deg, #04ff00, #04ff00, #04ff00, #ccff00, #ccff00, #ffe600, #ffe600, #ff9900, #ff9900, #ff5100, #ff5100, #ff0000, #ff0000, #ff5100, #ff5100, #ff9900, #ff9900, #ffe600, #ffe600, #ccff00, #ccff00, #04ff00, #04ff00, #04ff00); /* Tạo gradient ngang */
+      background-size: 1000%; /* Đặt kích thước background lớn hơn để có thể di chuyển */
+      background-position: left; /* Bắt đầu từ bên trái */
+      transition: background-position 3.3s ease; /* Tạo hiệu ứng chuyển động */
+      animation: moveBg 6.5s linear infinite; /* Áp dụng animation */
+      color:white;
+
+      &:hover {
+        //background-color: #218838;
+        //transform: translateY(-2px);
+        background:#ff0000;
+        transform: translateY(-2px);
+        color:black;
+        transition:cubic-bezier(0, 1, 1, 1)4.9s;
+      }
+    }
+  }
+
+  .cart-home-btn {
+    margin-top: 30px;
+    text-align: center;
+
+    .btn-home {
+      padding: 15px 25px;
+      background-color: #007bff;
+      color: #fff;
+      border-radius: 8px;
+      font-size: 18px;
+      font-weight: bold;
+      border: none;
+      cursor: pointer;
+      transition: background-color 0.3s ease, transform 0.2s ease;
+      transform: translateX(0); /* Vị trí bắt đầu */
+      background: linear-gradient(-90deg, #04ff00, #04ff00, #04ff00, #ccff00, #ccff00, #ffe600, #ffe600, #ff9900, #ff9900, #ff5100, #ff5100, #ff0000, #ff0000, #ff5100, #ff5100, #ff9900, #ff9900, #ffe600, #ffe600, #ccff00, #ccff00, #04ff00, #04ff00, #04ff00); /* Tạo gradient ngang */
+      background-size: 1000%; /* Đặt kích thước background lớn hơn để có thể di chuyển */
+      background-position: left; /* Bắt đầu từ bên trái */
+      transition: background-position 3.3s ease; /* Tạo hiệu ứng chuyển động */
+      animation: moveBg 6.5s linear infinite; /* Áp dụng animation */
+      color:white;
+      @keyframes moveBg {
+        from {
+          background-position: left; /* Bắt đầu từ bên trái */
+        }
+        to {
+          background-position: right; /* Kết thúc ở bên phải */
+        }
+    }
+
+      &:hover {
+        //background-color: #0056b3;
+        //transform: translateY(-2px);
+        background:#ff0000;
+        transform: translateY(-2px);
+        color:black;
+        transition:cubic-bezier(0, 1, 1, 1)4.9s;
+      }
+    }
+  }
+}
+#CartEmpty{
+  margin-left:325px;
+}

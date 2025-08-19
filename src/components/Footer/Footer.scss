@@ -1,0 +1,66 @@
+.footer {
+    padding: 20px 0;
+    background-color: #222;
+    color: #fff;
+  
+    .footer-content {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+  
+      .footer-logo {
+        font-size: 1.8rem;
+        font-weight: 700;
+        background: linear-gradient(-90deg, #04ff00, #ccff00, #ffe600, #ff9900, #ff5100, #ff0000, #ff5100, #ff9900, #ffe600, #ccff00, #04ff00);
+        -webkit-background-clip: text;
+        -moz-background-clip: text;
+        background-clip: text;   
+        -webkit-text-fill-color: transparent;     
+        background-size: 200%;
+        background-position: 0 0;
+        animation: colorShift 3.3s linear infinite;
+        cursor: pointer;
+    }
+    
+    @keyframes colorShift {
+        0% {
+            background-position: 0 0;
+        }
+        100% {
+            background-position: 200% 0;
+        }
+    }
+     
+      .footer-socials {
+        display: flex;
+        gap: 15px;
+        margin-top:5px;
+  
+        .footer-social-link {
+          color: #fff;
+          text-decoration: none;
+          font-weight: 500;
+          transition: color 0.3s ease;
+  
+          &:hover {
+            color: #f39c12;
+          }
+  
+          svg {
+            font-size: 20px;
+          }
+        }
+      }
+    }
+  
+    .footer-copyright {
+      font-size: 1.1rem;
+      font-weight: 400;
+      color: #bbb;
+      margin-left:465px;
+    }
+  }
+  #Contact{
+    margin-left:240px;
+    color:red;
+  }
